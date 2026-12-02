@@ -66,14 +66,16 @@ Currently seeking **internship opportunities** in software development and cloud
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 <a href="https://github.com/Nikhilsourav347/REPO-NAME">KMMS</a></h3>
-      <i>WRITE WHAT KMMS IS IN ONE LINE</i>
+      <h3>🏭 <a href="https://github.com/Nikhilsourav347/knitting-machine-management-system">Knitting Machine Management System</a></h3>
+      <i>Web application for machine operations, production tracking and reporting in knitting mills</i>
       <ul>
-        <li>FEATURE 1</li>
-        <li>FEATURE 2</li>
-        <li>FEATURE 3</li>
+        <li>Monitors machine status in real time with automated daily resets</li>
+        <li>Manages schedules, job orders and shift-wise production with role-based access</li>
+        <li>Generates PDF reports with DIA-wise production and balance calculations</li>
       </ul>
-      <img src="https://skillicons.dev/icons?i=TECH1,TECH2" />
+      <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres,githubactions" /><br/>
+      <img src="https://img.shields.io/badge/Riverpod-1F2937?style=flat-square" />
+      <img src="https://img.shields.io/badge/GitHub_Pages-1F2937?style=flat-square&logo=github&logoColor=white" />
     </td>
     <td width="50%" valign="top">
       <h3>🌍 <a href="https://github.com/Nikhilsourav347/Traveloop">Traveloop</a></h3>
@@ -120,11 +122,11 @@ Currently seeking **internship opportunities** in software development and cloud
   </tr>
   <tr>
     <td><b>Backend and Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,sqlite" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase,firebase,sqlite" /></td>
   </tr>
   <tr>
     <td><b>Cloud and Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,git,github,vscode,androidstudio,postman" /></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,vscode,androidstudio,postman" /></td>
   </tr>
   <tr>
     <td><b>Core Concepts</b></td>
@@ -134,12 +136,7 @@ Currently seeking **internship opportunities** in software development and cloud
 
 <br/>
 
-## 📊 GitHub Activity
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nikhilsourav347&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikhilsourav347&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" />
-</div>
 
 <br/>
 
